@@ -1,8 +1,6 @@
 - 课程信息
   - [课程信息](README.md)
 
-- 一、基础篇
-- 二、方法篇
-- 三、实践篇
-  - [WorkBuddy 生成 HTML 课件](chapters/WorkBuddy生成HTML课件.md)
-  - [HTML 课件嵌入 WPS 演示](chapters/HTML课件嵌入WPS演示.md)
+- 前言
+- 基础篇：WorkBuddy 入门与基础操作
+  - [第 01 章 认识 WorkBuddy](chapters/ch01/ch01.md)
