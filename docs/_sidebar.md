@@ -8,3 +8,5 @@
   - [第 03 章 界面导航与工作模式](chapters/ch03/ch03.md)
   - [第 04 章 工作空间、权限与模型配置](chapters/ch04/ch04.md)
   - [第 05 章 完成你的第一个任务](chapters/ch05/ch05.md)
+- 第二部分 功能进阶
+  - [第 06 章 教师专用提示词编写基础](chapters/ch06/ch06.md)
