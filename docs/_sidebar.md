@@ -7,6 +7,8 @@
   - [第 02 章 安装登录与基础配置](chapters/ch02/ch02.md)
   - [第 03 章 界面导航与工作模式](chapters/ch03/ch03.md)
   - [第 04 章 工作空间、权限与模型配置](chapters/ch04/ch04.md)
-  - [第 05 章 完成你的第一个任务](chapters/ch05/ch05.md)
+  - [第 05 章 完成第一个 WorkBuddy 任务](chapters/ch05/ch05.md)
+  - [第 06 章 素材的管理与使用](chapters/ch06/ch06.md)
+  - [第 07 章 专家、技能与连接器](chapters/ch07/ch07.md)
 - 第二部分 功能进阶
-  - [第 06 章 教师专用提示词编写基础](chapters/ch06/ch06.md)
+  - [第 08 章 教师专用提示词编写基础](chapters/ch08/ch08.md)
