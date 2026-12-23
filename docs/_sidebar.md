@@ -2,13 +2,29 @@
   - [课程信息](README.md)
 
 - 前言
-- 第一部分 基础入门
+- 第一部分 基础篇
   - [第 01 章 认识 WorkBuddy](chapters/ch01/ch01.md)
   - [第 02 章 安装登录与基础配置](chapters/ch02/ch02.md)
   - [第 03 章 界面导航与工作模式](chapters/ch03/ch03.md)
   - [第 04 章 工作空间、权限与模型配置](chapters/ch04/ch04.md)
   - [第 05 章 完成第一个 WorkBuddy 任务](chapters/ch05/ch05.md)
-  - [第 06 章 素材的管理与使用](chapters/ch06/ch06.md)
-  - [第 07 章 专家、技能与连接器](chapters/ch07/ch07.md)
-- 第二部分 功能进阶
-  - [第 08 章 教师专用提示词编写基础](chapters/ch08/ch08.md)
+- 第二部分 进阶篇
+  - [第 06 章 文件的管理与使用](chapters/ch06/ch06.md)
+  - [第 07 章 专家与专家团](chapters/ch07/ch07.md)
+  - [第 08 章 技能](chapters/ch08/ch08.md)
+  - [第 09 章 连接器](chapters/ch09/ch09.md)
+- 第三部分 教学场景应用实践
+  - [第 10 章 教师专用提示词编写基础](chapters/ch10/ch10.md)
+  - [第 11 章 教案准备](chapters/ch11/ch11.md)
+  - [第 12 章 课件制作](chapters/ch12/ch12.md)
+  - [第 13 章 课堂工具](chapters/ch13/ch13.md)
+  - [第 14 章 习题与试卷](chapters/ch14/ch14.md)
+  - [第 15 章 批改与评价](chapters/ch15/ch15.md)
+  - [第 16 章 教学复盘](chapters/ch16/ch16.md)
+  - [第 17 章 学科知识库搭建](chapters/ch17/ch17.md)
+  - [第 18 章 教师工作台定制](chapters/ch18/ch18.md)
+  - [第 19 章 教学工作流编排](chapters/ch19/ch19.md)
+- 附录
+  - [附录 A 文件处理技能参考](chapters/appendix_a/appendix_a.md)
+  - [附录 B 常用教学平台与工具参考](chapters/appendix_b/appendix_b.md)
+  - [附录 C 提示词参考](chapters/appendix_c/appendix_c.md)
